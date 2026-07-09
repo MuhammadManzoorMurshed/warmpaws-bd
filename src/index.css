@@ -1,0 +1,114 @@
+@import "tailwindcss";
+
+@plugin "daisyui" {
+    themes: light --default;
+}
+
+@config "../tailwind.config.js";
+
+.active {
+    background-color: #f8721f;
+}
+
+.navlink {
+    transition: transform 150ms ease-in;
+}
+
+.navlink:hover {
+    color: #f8721f;
+    transform: scale(105%);
+}
+
+.mySwiper .swiper-button-prev,
+.mySwiper .swiper-button-next {
+    background-color: #ff7a1a;
+    border-radius: 50%;
+    padding: 5px;
+    color: white;
+    --swiper-navigation-size: 24px;
+    transition: transform 150ms ease-in;
+}
+
+.mySwiper .swiper-button-prev:hover,
+.mySwiper .swiper-button-next:hover {
+    background-color: white;
+    color: #ff7a1a;
+    padding: 6px;
+    transform: scale(125%);
+}
+
+.btn-merge {
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+}
+
+.btn-merge::before,
+.btn-merge::after {
+    content: "";
+    position: absolute;
+    z-index: 5;
+    background-color: #f8721f;
+    color: white;
+    width: 50%;
+    height: 100%;
+    transition: transform 350ms ease-in;
+}
+
+.btn-merge::before {
+    left: 0;
+    transform: translateX(-100%);
+}
+
+.btn-merge::after {
+    right: 0;
+    transform: translateX(100%);
+}
+
+.btn-merge:hover span {
+    position: relative;
+    z-index: 10;
+    color: white;
+}
+
+.btn-merge:hover .vertical-bar {
+    color: black;
+}
+
+.btn-merge:hover::before,
+.btn-merge:hover::after {
+    transform: translateX(0);
+}
+
+.ring-text {
+    animation: spin 16s linear infinite;
+    transform-origin: center;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Basic Global Button Animations */
+.btn, button:not([class*="swiper-button"]) {
+    transition: transform 0.2s ease, box-shadow 0.2s ease, opacity 0.2s ease !important;
+}
+
+/* Basic Hover: scale up slightly */
+.btn:hover, button:not([class*="swiper-button"]):hover {
+    transform: scale(1.04) !important;
+    opacity: 0.95;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08) !important;
+}
+
+/* Basic Active Click: scale down slightly */
+.btn:active, button:not([class*="swiper-button"]):active {
+    transform: scale(0.97) !important;
+    transition: transform 0.1s ease !important;
+}

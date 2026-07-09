@@ -1,0 +1,51 @@
+[
+    {
+        "serviceId": 1,
+        "title": "Keep Pets Warm Indoors",
+        "category": "Warmth & Shelter",
+        "tips": [
+            "Provide a cozy bed away from cold floors and drafty windows.",
+            "Use pet-safe blankets or a heated pad designed for pets (never human electric blankets).",
+            "Limit time on balconies/rooftops during cold nights."
+        ],
+        "recommendedFor": [
+            "Cats",
+            "Dogs",
+            "Small Pets"
+        ],
+        "severityLevel": "High",
+        "icon": "home-heat"
+    },
+    {
+        "serviceId": 2,
+        "title": "Protect Paws and Skin",
+        "category": "Grooming & Protection",
+        "tips": [
+            "Apply pet-safe paw balm before walks to prevent cracking.",
+            "Wipe paws after outdoor walks to remove mud/salt/chemicals.",
+            "Brush regularly and avoid shaving coats too short in winter."
+        ],
+        "recommendedFor": [
+            "Dogs",
+            "Cats"
+        ],
+        "severityLevel": "Medium",
+        "icon": "paw-care"
+    },
+    {
+        "serviceId": 3,
+        "title": "Winter Nutrition and Hydration",
+        "category": "Food & Health",
+        "tips": [
+            "Ensure clean water is always available; cold weather can reduce drinking.",
+            "Adjust food portions if your pet is more active outdoors, but avoid overfeeding.",
+            "Watch for signs of illness (coughing, lethargy, shivering) and consult a vet if needed."
+        ],
+        "recommendedFor": [
+            "Cats",
+            "Dogs"
+        ],
+        "severityLevel": "High",
+        "icon": "bowl-water"
+    }
+]

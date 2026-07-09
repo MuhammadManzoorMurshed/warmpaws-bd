@@ -1,0 +1,144 @@
+[
+    {
+        "vetId": "vet-001",
+        "name": "Dr. Amelia Carter",
+        "title": "Senior Veterinarian (DVM)",
+        "specialties": [
+            "Small Animals",
+            "Preventive Care",
+            "Dermatology"
+        ],
+        "experienceYears": 9,
+        "rating": 4.9,
+        "reviewsCount": 218,
+        "clinicName": "PawWell Veterinary Clinic",
+        "location": "Dhaka, Bangladesh",
+        "availableDays": [
+            "Sun",
+            "Mon",
+            "Wed",
+            "Thu"
+        ],
+        "availableTime": "10:00 AM - 6:00 PM",
+        "languages": [
+            "English",
+            "Bengali"
+        ],
+        "consultationFee": 900,
+        "feeCurrency": "BDT",
+        "email": "amelia.carter@pawwellclinic.com",
+        "phone": "+880-1XXXXXXXXX",
+        "image": "https://i.postimg.cc/example-vet1.jpg",
+        "bio": "Focused on preventive care and skin conditions, helping pets stay healthy year-round.",
+        "social": {
+            "facebook": "https://facebook.com/",
+            "linkedin": "https://linkedin.com/"
+        }
+    },
+    {
+        "vetId": "vet-002",
+        "name": "Dr. Ryan Mitchell",
+        "title": "Veterinary Surgeon (DVM)",
+        "specialties": [
+            "Soft Tissue Surgery",
+            "Emergency Care",
+            "Orthopedics"
+        ],
+        "experienceYears": 11,
+        "rating": 4.8,
+        "reviewsCount": 176,
+        "clinicName": "CarePlus Animal Hospital",
+        "location": "Chattogram, Bangladesh",
+        "availableDays": [
+            "Mon",
+            "Tue",
+            "Thu",
+            "Sat"
+        ],
+        "availableTime": "12:00 PM - 8:00 PM",
+        "languages": [
+            "English"
+        ],
+        "consultationFee": 1200,
+        "feeCurrency": "BDT",
+        "email": "ryan.mitchell@careplusanimal.com",
+        "phone": "+880-1XXXXXXXXX",
+        "image": "https://i.postimg.cc/example-vet2.jpg",
+        "bio": "Experienced in emergency response and surgical procedures with a calm, pet-first approach.",
+        "social": {
+            "twitter": "https://x.com/",
+            "linkedin": "https://linkedin.com/"
+        }
+    },
+    {
+        "vetId": "vet-003",
+        "name": "Dr. Sofia Nguyen",
+        "title": "Exotics & Avian Vet (DVM)",
+        "specialties": [
+            "Birds",
+            "Rabbits",
+            "Exotic Pets"
+        ],
+        "experienceYears": 7,
+        "rating": 4.7,
+        "reviewsCount": 132,
+        "clinicName": "Happy Tails Vet Center",
+        "location": "Sylhet, Bangladesh",
+        "availableDays": [
+            "Sun",
+            "Tue",
+            "Wed",
+            "Fri"
+        ],
+        "availableTime": "9:00 AM - 4:00 PM",
+        "languages": [
+            "English",
+            "Bengali"
+        ],
+        "consultationFee": 1000,
+        "feeCurrency": "BDT",
+        "email": "sofia.nguyen@happytailsvet.com",
+        "phone": "+880-1XXXXXXXXX",
+        "image": "https://i.postimg.cc/example-vet3.jpg",
+        "bio": "Specializes in gentle, low-stress care for birds and small exotic companions.",
+        "social": {
+            "instagram": "https://instagram.com/",
+            "facebook": "https://facebook.com/"
+        }
+    },
+    {
+        "vetId": "vet-004",
+        "name": "Dr. Ethan Brooks",
+        "title": "Pet Nutrition Specialist (DVM)",
+        "specialties": [
+            "Nutrition",
+            "Weight Management",
+            "Chronic Care Support"
+        ],
+        "experienceYears": 8,
+        "rating": 4.9,
+        "reviewsCount": 201,
+        "clinicName": "VitalPaws Pet Clinic",
+        "location": "Rajshahi, Bangladesh",
+        "availableDays": [
+            "Mon",
+            "Wed",
+            "Thu",
+            "Fri"
+        ],
+        "availableTime": "11:00 AM - 7:00 PM",
+        "languages": [
+            "English"
+        ],
+        "consultationFee": 850,
+        "feeCurrency": "BDT",
+        "email": "ethan.brooks@vitalpawsclinic.com",
+        "phone": "+880-1XXXXXXXXX",
+        "image": "https://i.postimg.cc/example-vet4.jpg",
+        "bio": "Creates practical diet plans for healthier, happier pets—especially for long-term conditions.",
+        "social": {
+            "linkedin": "https://linkedin.com/",
+            "website": "https://example.com/"
+        }
+    }
+]

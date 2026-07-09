@@ -1,0 +1,12 @@
+import React from 'react';
+
+const Loading = () => {
+    console.log("Loader worked!");
+    return (
+        <div className='flex justify-center items-center'>
+            <span className="loading loading-ball loading-xl"></span>
+        </div>
+    );
+};
+
+export default Loading;
