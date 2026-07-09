@@ -4,7 +4,7 @@ import { Autoplay, Navigation, Pagination } from 'swiper/modules';
 import pet1 from './../../../assets/pet1.jpg';
 import pet2 from './../../../assets/pet2.jpg';
 import pet3 from './../../../assets/pet3.jpg';
-import pet4 from './../../../assets/pet4.jpg';
+import pet4 from './../../../assets/pet5.jpg';
 
 const HeroSlider = () => {
     return (
