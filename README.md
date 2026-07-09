@@ -3,8 +3,8 @@
 ## About / Purpose
 WarmPaws is a professional and responsive Pet Care & Grooming Services web application. The platform is designed to connect pet owners with specialized grooming services, allowing users to browse services, view detailed slots, pricing, and book sessions. It features Firebase authentication for secure account management, dynamic home page elements, and interactive animations for a premium user experience.
 
-## Live Demo
-🔗 **Live Website URL**: `[https://warmpaws-bd.web.app]`
+## 🔗 Live Demo
+**[Visit the Live Website](https://warmpaws-bd.web.app)**
 
 ## How to use
 1. **Browse Services**: Visit the home page or click "Services" in the navbar to explore different grooming services.
